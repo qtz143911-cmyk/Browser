@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">PilotTab</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_automate">Automate</string>
+    <string name="nav_workflows">Workflows</string>
+    <string name="nav_security">Security</string>
+    <string name="omnibox_placeholder">Search or enter HTTPS address</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_forward">Navigate forward</string>
+    <string name="cd_home">Open Practice Lab</string>
+    <string name="cd_refresh">Reload page</string>
+    <string name="cd_stop_load">Stop loading</string>
+    <string name="cd_tabs">Manage browser tabs</string>
+    <string name="cd_more_menu">Browser options</string>
+    <string name="cd_bookmark">Toggle bookmark</string>
+    <string name="cd_site_security">View site security and automation trust</string>
+    <string name="cd_automate_fab">Open AI Automation Agent</string>
+    <string name="cd_close_tab">Close tab</string>
+    <string name="cd_new_tab">Open new tab</string>
+    <string name="cd_new_private_tab">Open private tab</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_run_workflow">Run workflow on active tab</string>
+    <string name="cd_edit_workflow">Edit workflow</string>
+    <string name="cd_hero_banner">PilotTab AI browser automation illustration</string>
+    <string name="cd_security_shield">PilotTab secured access shield emblem</string>
+    <string name="security_badge_https">HTTPS Verified</string>
+    <string name="security_badge_sandbox">Local Sandbox</string>
+    <string name="security_badge_http">Unencrypted HTTP</string>
+    <string name="security_badge_private">Private Session</string>
+    <string name="action_run_all">Run Plan</string>
+    <string name="action_step_next">Step Next</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_plan">Generate Action Plan</string>
+    <string name="action_scan">Scan Page DOM</string>
+    <string name="action_save_workflow">Save Workflow</string>
+</resources>

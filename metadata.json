@@ -1,0 +1,6 @@
+{
+  "name": "PilotTab",
+  "description": "Chrome-style Android browser with AI-powered website automation, DOM inspection, form filling, and repeatable task workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
